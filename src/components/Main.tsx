@@ -2,7 +2,7 @@ import React from "react";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import '../assets/styles/Main.scss';
-import profilePic from "../assets/images/Pic01.png";
+import profilePic from "../assets/images/pic01.png";
 
 function Main() {
 
