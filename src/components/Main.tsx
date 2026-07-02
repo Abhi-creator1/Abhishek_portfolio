@@ -18,10 +18,10 @@ function Main() {
             <a href="https://www.linkedin.com/in/abhishek-thakur85/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
           <h1>Abhishek Thakur</h1>
-          <p>Mechatronics &amp; Robotics Engineer</p>
+          <p>Robotics Engineer</p>
           <p className="intro">
             Building intelligent robotic systems through control, simulation,
-            embedded development, and machine learning.
+            embedded development, and AI integration.
           </p>
 
           <div className="mobile_social_icons">
