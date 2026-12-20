@@ -1,7 +1,6 @@
 import React from "react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
-    faAws,
     faDocker,
     faGitAlt,
     faGithub,
@@ -38,7 +37,7 @@ const icon = (toolIcon: any) => <FontAwesomeIcon icon={toolIcon} />;
 const expertiseItems: ExpertiseItem[] = [
     {
         title: "Robotics Software & Control",
-        description: "I develop robotic systems from simulation to hardware, including motion planning, inverse kinematics, sensor integration, digital twins, and remote operation.",
+        description: "I develop robotic systems from simulation to hardware, including motion planning, inverse kinematics, sensor integration, containerised deployment, and remote operation.",
         icon: icon(faRobot),
         tools: [
             { name: "ROS / ROS 2", icon: icon(faNetworkWired) },
@@ -78,7 +77,6 @@ const expertiseItems: ExpertiseItem[] = [
             { name: "Imitation learning", icon: icon(faNetworkWired) },
             { name: "YOLO", icon: icon(faCamera) },
             { name: "Hugging Face", icon: icon(faGithub) },
-            { name: "AWS", icon: icon(faAws) },
             { name: "Ollama / local LLMs", icon: icon(faTerminal) }
         ]
     }
